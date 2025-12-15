@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Kinetic Particles",
+  "description": "A real-time 3D particle system controlled by hand gestures and Gemini AI. Use your hand to interact with the particles, and use Gemini to generate custom 3D shapes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
